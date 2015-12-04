@@ -7,7 +7,7 @@ Facebook API URL: https://api.facebook.com/restserver.php
 
 Google+ API URL: https://clients6.google.com/rpc
 
-Twitter: http://opensharecount.com/count.json
+Twitter (workaround) API URL: http://opensharecount.com/count.json
 
 Pinterest API URL: https://api.pinterest.com/v1/urls/count.json
 
