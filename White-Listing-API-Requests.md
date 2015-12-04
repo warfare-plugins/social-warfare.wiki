@@ -18,3 +18,5 @@ StumbleUpon API URL: https://www.stumbleupon.com/services/1.01/badge.getinfo
 Reddit API URL: https://www.reddit.com/api/info.json
 
 Tumblr API URL: https://api.tumblr.com/v2/share/stats
+
+Bitly API URL: https://api-ssl.bitly.com/v3/shorten
