@@ -1,10 +1,10 @@
 While all versions will maintain a numerical, semantic version, each release will also contain codename. These will be determined in the following manner:
 
-For each major/primary release (e.g. Version 3), a new theme will be selected. The theme will be a hugely significant movie or movie franchise. This theme will not be the actual name of the primary release. The primary release will be named using the same rule as the secondary release.
+**Major Releases:** For each major/primary release (e.g. Version 3), a new theme will be selected. The theme will be a hugely significant movie or movie franchise. This theme will not be the actual name of the primary release. The primary release will be named using the same rule as the secondary release.
 
-For each secondary release (e.g. Version 3.1), a clearly obvious and fun reference to the above theme will be used. This may be a character from the franchise, a mythical creature, a location, etc. 
+**Secondary Releases:** For each secondary release (e.g. Version 3.1), a clearly obvious and fun reference to the above theme will be used. This may be a character from the franchise, a mythical creature, a location, etc. 
 
-Fore each tertiary release (e.g. Version 3.1.3), no name will be assigned.
+**Tertiary Releases:** Fore each tertiary release (e.g. Version 3.1.3), no name will be assigned.
 
 # Version 3: The Princess Bride
 * 3.2 - Buttercup
